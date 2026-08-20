@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Adit ✦</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<main class="app">
+
+    <!-- START -->
+    <section id="start-screen" class="screen active">
+
+        <div class="orbit orbit-1">✦</div>
+        <div class="orbit orbit-2">★</div>
+        <div class="orbit orbit-3">♡</div>
+
+        <div class="mini-label">WELCOME TO</div>
+
+        <div class="quiz-logo">
+            <div class="quiz-word">
+                <span>Q</span><span>U</span><span>I</span><span>Z</span>
+            </div>
+
+            <div class="time-word">
+                <span>T</span><span>I</span><span>M</span><span>E</span>
+            </div>
+
+            <div class="logo-star">✦</div>
+        </div>
+
+        <div class="start-card">
+            <p>seberapa kenal kamu</p>
+            <strong>sama Adit?</strong>
+        </div>
+
+        <button id="start-btn" class="main-btn">
+            LET'S GO <span>→</span>
+        </button>
+
+        <div class="tiny">15 questions • 1 challenge</div>
+
+    </section>
+
+
+    <!-- QUIZ -->
+    <section id="quiz-screen" class="screen">
+
+        <header class="quiz-header">
+
+            <div class="top-line">
+                <span>ABOUT ADIT</span>
+                <span>
+                    <b id="current-number">01</b>/15
+                </span>
+            </div>
+
+            <div id="star-progress" class="star-progress"></div>
+
+        </header>
+
+        <div class="question-card">
+
+            <div class="question-label">QUESTION</div>
+
+            <h2 id="question-text"></h2>
+
+            <div id="answers" class="answers"></div>
+
+            <div id="feedback" class="feedback"></div>
+
+        </div>
+
+        <button id="next-btn" class="next-btn" disabled>
+            NEXT <span>→</span>
+        </button>
+
+    </section>
+
+
+    <!-- RESULT -->
+    <section id="result-screen" class="screen">
+
+        <div class="result-top">✦ QUIZ COMPLETE ✦</div>
+
+        <h1>YOUR<br><span>SCORE</span></h1>
+
+        <div class="score-box">
+            <strong id="score">0</strong>
+            <small>/15</small>
+        </div>
+
+        <p id="result-message"></p>
+
+        <button id="rank-btn" class="rank-btn">
+            ✦ SEE YOUR RANK ✦
+        </button>
+
+    </section>
+
+
+    <!-- RANK -->
+    <section id="rank-screen" class="screen">
+
+        <div class="rank-label">YOUR RANK</div>
+
+        <div id="rank-icon" class="rank-icon">⭐</div>
+
+        <h1 id="rank-name">GETTING CLOSER</h1>
+
+        <div id="rank-score" class="rank-score">
+            0 / 15
+        </div>
+
+        <div class="rank-card">
+
+            <strong id="rank-title"></strong>
+
+            <p id="rank-description"></p>
+
+        </div>
+
+        <button id="trophy-btn" class="trophy-btn hidden">
+            🏆 CLAIM YOUR TROPHY
+        </button>
+
+        <button id="rank-back-btn" class="back-btn">
+            ← BACK
+        </button>
+
+    </section>
+
+
+    <!-- TROPHY -->
+    <section id="trophy-screen" class="screen">
+
+        <div id="trophy-particles"></div>
+
+        <div class="trophy-glow">✦</div>
+
+        <div class="big-trophy">🏆</div>
+
+        <div class="perfect-label">
+            PERFECT SCORE
+        </div>
+
+        <h1 class="trophy-title">
+            ADIT<br>
+            <span>ENCYCLOPEDIA</span>
+        </h1>
+
+        <div class="perfect-score">
+            15 / 15
+        </div>
+
+        <p class="trophy-message">
+            Gila sih.<br>
+            Lu bener-bener hafal semuanya.
+        </p>
+
+        <button id="trophy-back-btn" class="back-btn">
+            ← BACK TO RANK
+        </button>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
